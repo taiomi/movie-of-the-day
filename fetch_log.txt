@@ -2507,3 +2507,7 @@
 [2026-11-28 09:53:38] Selected movie: Tess (ID: 11121) for day 621 since start
 [2026-11-28 09:53:38] Successfully saved movie data for: Tess
 [2026-11-28 09:53:38] Movie fetch process completed
+[2026-11-29 09:56:44] Starting movie fetch process
+[2026-11-29 09:56:44] Selected movie: Diary of a Country Priest (ID: 43376) for day 622 since start
+[2026-11-29 09:56:44] Successfully saved movie data for: Diary of a Country Priest
+[2026-11-29 09:56:44] Movie fetch process completed
