@@ -1,26 +1,27 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-11-30",
     "movie": {
-        "id": 43376,
-        "title": "Diary of a Country Priest",
-        "tagline": "A priest of humble origin, lost in the maze of worldiness",
-        "overview": "An inexperienced, sickly priest shows up in the rural French community of Ambricourt, where he joins the community's clergy. But the locals don't take kindly to the priest, and his ascetic ways and unsociable demeanor make him an outcast. During Bible studies at the nearby girls school, he is continually mocked by his students. Then his attempt to intervene in a family feud backfires into a scandal. His failures, compounded with his declining health, begin to erode his faith.",
-        "releaseDate": "1951-02-07",
-        "runtime": 115,
-        "voteAverage": 7.476,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/mft7ZJqHxUyFaLL3ZYXX1MN2Gro.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/luytZGyalDVIBy2jDk51EKV45T8.jpg",
-        "director": "Robert Bresson",
+        "id": 311,
+        "title": "Once Upon a Time in America",
+        "tagline": "Crime, passion and lust for power.",
+        "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
+        "releaseDate": "1984-05-23",
+        "runtime": 139,
+        "voteAverage": 8.367,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
+        "director": "Sergio Leone",
         "cast": [
-            "Claude Laydu",
-            "Jean Riveyre",
-            "Adrien Borel",
-            "Rachel B\u00e9rendt",
-            "Nicole Maurey"
+            "Robert De Niro",
+            "James Woods",
+            "Elizabeth McGovern",
+            "Joe Pesci",
+            "Burt Young"
         ],
         "genres": [
-            "Drama"
+            "Drama",
+            "Crime"
         ]
     }
 }
