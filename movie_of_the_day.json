@@ -1,27 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-01",
     "movie": {
-        "id": 311,
-        "title": "Once Upon a Time in America",
-        "tagline": "Crime, passion and lust for power.",
-        "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
-        "releaseDate": "1984-05-23",
-        "runtime": 139,
-        "voteAverage": 8.367,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
-        "director": "Sergio Leone",
+        "id": 42987,
+        "title": "The Servant",
+        "tagline": "A Terrifyingly Beautiful Motion Picture!",
+        "overview": "An indolent aristocrat gets more than he bargained for when he hires a competent but silently devious manservant.",
+        "releaseDate": "1963-11-14",
+        "runtime": 116,
+        "voteAverage": 7.593,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/pRa4og93BeOoMCt6oWuPCwu5Coo.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/a5NNxs0HA6CEEtCNCUDvOZiQqIK.jpg",
+        "director": "Joseph Losey",
         "cast": [
-            "Robert De Niro",
-            "James Woods",
-            "Elizabeth McGovern",
-            "Joe Pesci",
-            "Burt Young"
+            "Dirk Bogarde",
+            "James Fox",
+            "Sarah Miles",
+            "Wendy Craig",
+            "Catherine Lacey"
         ],
         "genres": [
-            "Drama",
-            "Crime"
+            "Drama"
         ]
     }
 }
