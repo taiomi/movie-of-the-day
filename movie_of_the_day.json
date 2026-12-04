@@ -1,27 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-04",
     "movie": {
-        "id": 275,
-        "title": "Fargo",
-        "tagline": "A lot can happen in the middle of nowhere.",
-        "overview": "Jerry Lundegaard is a small-town Minnesota car salesman deeply in debt and willing to do almost anything to get out. Police chief Marge Gunderson discovers a string of violent crimes as Jerry's schemes spiral out of control.",
-        "releaseDate": "1996-03-08",
-        "runtime": 98,
-        "voteAverage": 7.848,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/747dgDfL5d8esobk7h4odaOFhUq.jpg",
-        "director": "Joel Coen",
+        "id": 31416,
+        "title": "The Wind",
+        "tagline": "A tornado of human emotions.",
+        "overview": "When Letty Mason relocates to West Texas, she finds herself unsettled by the ever-present wind and sand. Arriving at her new home at the ranch of her cousin, Beverly, she receives a surprisingly cold welcome from his wife, Cora. Soon tensions in the family and unwanted attention from a trio of suitors leave Letty increasingly disturbed.",
+        "releaseDate": "1928-09-15",
+        "runtime": 76,
+        "voteAverage": 7.338,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/iWMJqsI7ZDzbXVtUEvadZP44Xi1.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/6sH0C3wbgeAZluds0qEI0nOUOB9.jpg",
+        "director": "Victor Sj\u00f6str\u00f6m",
         "cast": [
-            "Frances McDormand",
-            "William H. Macy",
-            "Steve Buscemi",
-            "Peter Stormare",
-            "Harve Presnell"
+            "Lillian Gish",
+            "Lars Hanson",
+            "Montagu Love",
+            "Dorothy Cumming",
+            "Edward Earle"
         ],
         "genres": [
-            "Crime",
             "Drama",
+            "Western",
+            "Romance",
             "Thriller"
         ]
     }
