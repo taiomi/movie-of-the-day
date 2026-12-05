@@ -1,29 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "movie": {
-        "id": 31416,
-        "title": "The Wind",
-        "tagline": "A tornado of human emotions.",
-        "overview": "When Letty Mason relocates to West Texas, she finds herself unsettled by the ever-present wind and sand. Arriving at her new home at the ranch of her cousin, Beverly, she receives a surprisingly cold welcome from his wife, Cora. Soon tensions in the family and unwanted attention from a trio of suitors leave Letty increasingly disturbed.",
-        "releaseDate": "1928-09-15",
-        "runtime": 76,
-        "voteAverage": 7.338,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/iWMJqsI7ZDzbXVtUEvadZP44Xi1.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/6sH0C3wbgeAZluds0qEI0nOUOB9.jpg",
-        "director": "Victor Sj\u00f6str\u00f6m",
+        "id": 42836,
+        "title": "Comradeship",
+        "tagline": "",
+        "overview": "At a mine on the shared edge of France and Germany, an underground explosion leads to the entrapment of a group of French miners. In an effort to save the trapped Frenchmen, German miners Wittkopp and Kasper take it upon themselves to traverse a crumbling war tunnel leading down into the mines. Yet, though the workers harbor no political biases against one another, their callous, less tolerant bosses hope to halt this cross-cultural rescue mission.",
+        "releaseDate": "1931-11-17",
+        "runtime": 93,
+        "voteAverage": 7,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/fzzAJplZGLzhBGdcHTObyCbkYS2.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/x8Ta8xVfffyyGA9k8sdGf3VCFo2.jpg",
+        "director": "G.W. Pabst",
         "cast": [
-            "Lillian Gish",
-            "Lars Hanson",
-            "Montagu Love",
-            "Dorothy Cumming",
-            "Edward Earle"
+            "Alexander Granach",
+            "Fritz Kampers",
+            "Ernst Busch",
+            "Elisabeth Wendt",
+            "Gustav P\u00fcttjer"
         ],
         "genres": [
-            "Drama",
-            "Western",
-            "Romance",
-            "Thriller"
+            "Drama"
         ]
     }
 }
