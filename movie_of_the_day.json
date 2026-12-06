@@ -1,23 +1,23 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-06",
     "movie": {
-        "id": 42836,
-        "title": "Comradeship",
-        "tagline": "",
-        "overview": "At a mine on the shared edge of France and Germany, an underground explosion leads to the entrapment of a group of French miners. In an effort to save the trapped Frenchmen, German miners Wittkopp and Kasper take it upon themselves to traverse a crumbling war tunnel leading down into the mines. Yet, though the workers harbor no political biases against one another, their callous, less tolerant bosses hope to halt this cross-cultural rescue mission.",
-        "releaseDate": "1931-11-17",
-        "runtime": 93,
-        "voteAverage": 7,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/fzzAJplZGLzhBGdcHTObyCbkYS2.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/x8Ta8xVfffyyGA9k8sdGf3VCFo2.jpg",
-        "director": "G.W. Pabst",
+        "id": 1040,
+        "title": "The Leopard",
+        "tagline": "Luchino Visconti's enduring romantic adventure",
+        "overview": "As Garibaldi's troops begin the unification of Italy in the 1860s, an aristocratic Sicilian family grudgingly adapts to the sweeping social changes undermining their way of life.",
+        "releaseDate": "1963-03-27",
+        "runtime": 186,
+        "voteAverage": 7.726,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/myikoqu8Z2gtE7TaBgk9r6fB9MF.jpg",
+        "director": "Luchino Visconti",
         "cast": [
-            "Alexander Granach",
-            "Fritz Kampers",
-            "Ernst Busch",
-            "Elisabeth Wendt",
-            "Gustav P\u00fcttjer"
+            "Burt Lancaster",
+            "Claudia Cardinale",
+            "Alain Delon",
+            "Paolo Stoppa",
+            "Rina Morelli"
         ],
         "genres": [
             "Drama"

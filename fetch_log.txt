@@ -2531,3 +2531,7 @@
 [2026-12-05 10:18:59] Selected movie: Kameradschaft (ID: 42836) for day 628 since start
 [2026-12-05 10:18:59] Successfully saved movie data for: Comradeship
 [2026-12-05 10:18:59] Movie fetch process completed
+[2026-12-06 09:59:30] Starting movie fetch process
+[2026-12-06 09:59:30] Selected movie: The Leopard (ID: 1040) for day 629 since start
+[2026-12-06 09:59:30] Successfully saved movie data for: The Leopard
+[2026-12-06 09:59:30] Movie fetch process completed
