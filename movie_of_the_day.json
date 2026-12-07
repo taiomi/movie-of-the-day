@@ -1,26 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "movie": {
-        "id": 1040,
-        "title": "The Leopard",
-        "tagline": "Luchino Visconti's enduring romantic adventure",
-        "overview": "As Garibaldi's troops begin the unification of Italy in the 1860s, an aristocratic Sicilian family grudgingly adapts to the sweeping social changes undermining their way of life.",
-        "releaseDate": "1963-03-27",
-        "runtime": 186,
-        "voteAverage": 7.726,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/riSUxwoK3xjkOgy6YJSvPhi7cO6.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/myikoqu8Z2gtE7TaBgk9r6fB9MF.jpg",
-        "director": "Luchino Visconti",
+        "id": 492,
+        "title": "Being John Malkovich",
+        "tagline": "Ever wanted to be someone else? Now you can.",
+        "overview": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body.",
+        "releaseDate": "1999-10-29",
+        "runtime": 113,
+        "voteAverage": 7.426,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/31FGQu3OnwdmS4COquENe0vMZc0.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/1Nyjb7aeRKynWgmOl8he5ZcvWLm.jpg",
+        "director": "Spike Jonze",
         "cast": [
-            "Burt Lancaster",
-            "Claudia Cardinale",
-            "Alain Delon",
-            "Paolo Stoppa",
-            "Rina Morelli"
+            "John Cusack",
+            "Cameron Diaz",
+            "John Malkovich",
+            "Catherine Keener",
+            "Orson Bean"
         ],
         "genres": [
-            "Drama"
+            "Comedy",
+            "Drama",
+            "Fantasy"
         ]
     }
 }
