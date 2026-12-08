@@ -1,28 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-08",
     "movie": {
-        "id": 492,
-        "title": "Being John Malkovich",
-        "tagline": "Ever wanted to be someone else? Now you can.",
-        "overview": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body.",
-        "releaseDate": "1999-10-29",
-        "runtime": 113,
-        "voteAverage": 7.426,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/31FGQu3OnwdmS4COquENe0vMZc0.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/1Nyjb7aeRKynWgmOl8he5ZcvWLm.jpg",
-        "director": "Spike Jonze",
+        "id": 8088,
+        "title": "Broken Embraces",
+        "tagline": "Passion, obsession, wealth, jealousy, family, guilt, and creativity.",
+        "overview": "Harry Caine, a blind writer, reaches this moment in time when he has to heal his wounds from 14 years back. He was then still known by his real name, Mateo Blanco, and directing his last movie.",
+        "releaseDate": "2009-03-18",
+        "runtime": 127,
+        "voteAverage": 7.1,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/uPTOKnc9bzPp1emH3TyuKOGIylQ.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/shrpF5ZivObmV3hnCK8sSS0DP5z.jpg",
+        "director": "Pedro Almod\u00f3var",
         "cast": [
-            "John Cusack",
-            "Cameron Diaz",
-            "John Malkovich",
-            "Catherine Keener",
-            "Orson Bean"
+            "Pen\u00e9lope Cruz",
+            "Llu\u00eds Homar",
+            "Blanca Portillo",
+            "Jos\u00e9 Luis G\u00f3mez",
+            "Rub\u00e9n Ochandiano"
         ],
         "genres": [
-            "Comedy",
             "Drama",
-            "Fantasy"
+            "Romance",
+            "Thriller"
         ]
     }
 }

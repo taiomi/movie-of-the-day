@@ -2539,3 +2539,7 @@
 [2026-12-07 11:05:49] Selected movie: Being John Malkovich (ID: 492) for day 630 since start
 [2026-12-07 11:05:49] Successfully saved movie data for: Being John Malkovich
 [2026-12-07 11:05:49] Movie fetch process completed
+[2026-12-08 12:54:19] Starting movie fetch process
+[2026-12-08 12:54:19] Selected movie: Broken Embraces (ID: 8088) for day 631 since start
+[2026-12-08 12:54:20] Successfully saved movie data for: Broken Embraces
+[2026-12-08 12:54:20] Movie fetch process completed
