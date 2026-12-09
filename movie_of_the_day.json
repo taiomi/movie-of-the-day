@@ -1,28 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-09",
     "movie": {
-        "id": 8088,
-        "title": "Broken Embraces",
-        "tagline": "Passion, obsession, wealth, jealousy, family, guilt, and creativity.",
-        "overview": "Harry Caine, a blind writer, reaches this moment in time when he has to heal his wounds from 14 years back. He was then still known by his real name, Mateo Blanco, and directing his last movie.",
-        "releaseDate": "2009-03-18",
-        "runtime": 127,
-        "voteAverage": 7.1,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/uPTOKnc9bzPp1emH3TyuKOGIylQ.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/shrpF5ZivObmV3hnCK8sSS0DP5z.jpg",
-        "director": "Pedro Almod\u00f3var",
+        "id": 27372,
+        "title": "There Was a Father",
+        "tagline": "",
+        "overview": "Shuhei Horikawa, a poor schoolteacher, struggles to raise his son Ryohei by himself, despite neither money nor prospects.",
+        "releaseDate": "1942-04-01",
+        "runtime": 93,
+        "voteAverage": 6.983,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/oJ2jVlhj60ofzFfXjfLkOD01rxZ.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ubi0BuKxVFEHkrTVmAkeTVxXdih.jpg",
+        "director": "Yasujir\u014d Ozu",
         "cast": [
-            "Pen\u00e9lope Cruz",
-            "Llu\u00eds Homar",
-            "Blanca Portillo",
-            "Jos\u00e9 Luis G\u00f3mez",
-            "Rub\u00e9n Ochandiano"
+            "Chish\u016b Ry\u016b",
+            "Sh\u016bji Sano",
+            "Haruhiko Tsuda",
+            "Shin Saburi",
+            "Takeshi Sakamoto"
         ],
         "genres": [
-            "Drama",
-            "Romance",
-            "Thriller"
+            "Drama"
         ]
     }
 }
