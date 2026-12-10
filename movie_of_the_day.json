@@ -1,23 +1,23 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "movie": {
-        "id": 27372,
-        "title": "There Was a Father",
+        "id": 20530,
+        "title": "Late Spring",
         "tagline": "",
-        "overview": "Shuhei Horikawa, a poor schoolteacher, struggles to raise his son Ryohei by himself, despite neither money nor prospects.",
-        "releaseDate": "1942-04-01",
-        "runtime": 93,
-        "voteAverage": 6.983,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/oJ2jVlhj60ofzFfXjfLkOD01rxZ.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ubi0BuKxVFEHkrTVmAkeTVxXdih.jpg",
+        "overview": "Noriko is perfectly happy living at home with her widowed father, Shukichi, and has no plans to marry -- that is, until her aunt Masa convinces Shukichi that unless he marries off his 27-year-old daughter soon, she will likely remain alone for the rest of her life. When Noriko resists Masa's matchmaking, Shukichi is forced to deceive his daughter and sacrifice his own happiness to do what he believes is right.",
+        "releaseDate": "1949-09-13",
+        "runtime": 108,
+        "voteAverage": 8.011,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sKEncrsqPxibvlWbsXYsPhXGBjw.jpg",
         "director": "Yasujir\u014d Ozu",
         "cast": [
             "Chish\u016b Ry\u016b",
-            "Sh\u016bji Sano",
-            "Haruhiko Tsuda",
-            "Shin Saburi",
-            "Takeshi Sakamoto"
+            "Setsuko Hara",
+            "Yumeji Tsukioka",
+            "Haruko Sugimura",
+            "H\u014dhi Aoki"
         ],
         "genres": [
             "Drama"
