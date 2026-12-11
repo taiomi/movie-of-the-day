@@ -1,23 +1,23 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "movie": {
-        "id": 20530,
-        "title": "Late Spring",
-        "tagline": "",
-        "overview": "Noriko is perfectly happy living at home with her widowed father, Shukichi, and has no plans to marry -- that is, until her aunt Masa convinces Shukichi that unless he marries off his 27-year-old daughter soon, she will likely remain alone for the rest of her life. When Noriko resists Masa's matchmaking, Shukichi is forced to deceive his daughter and sacrifice his own happiness to do what he believes is right.",
-        "releaseDate": "1949-09-13",
-        "runtime": 108,
-        "voteAverage": 8.011,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/iNtRSY2AGjW1VDXDR79bKsNUdus.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sKEncrsqPxibvlWbsXYsPhXGBjw.jpg",
-        "director": "Yasujir\u014d Ozu",
+        "id": 426426,
+        "title": "Roma",
+        "tagline": "There are periods in history that scar societies and moments in life that transform us as individuals.",
+        "overview": "In 1970s Mexico City, two domestic workers help a mother of four while her husband is away for an extended period of time.",
+        "releaseDate": "2018-11-21",
+        "runtime": 135,
+        "voteAverage": 7.614,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/dtIIyQyALk57ko5bjac7hi01YQ.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/zl9uqCl5iUSb50sTk2BPzw6bJnU.jpg",
+        "director": "Alfonso Cuar\u00f3n",
         "cast": [
-            "Chish\u016b Ry\u016b",
-            "Setsuko Hara",
-            "Yumeji Tsukioka",
-            "Haruko Sugimura",
-            "H\u014dhi Aoki"
+            "Yalitza Aparicio",
+            "Marina de Tavira",
+            "Diego Cortina Autrey",
+            "Carlos Peralta",
+            "Marco Graf"
         ],
         "genres": [
             "Drama"
