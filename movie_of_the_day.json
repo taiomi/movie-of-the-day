@@ -1,28 +1,27 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "movie": {
-        "id": 9479,
-        "title": "The Nightmare Before Christmas",
-        "tagline": "A holiday film for the whole family... except yours.",
-        "overview": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
-        "releaseDate": "1993-10-09",
-        "runtime": 76,
-        "voteAverage": 7.859,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
-        "director": "Henry Selick",
+        "id": 666277,
+        "title": "Past Lives",
+        "tagline": "A heartrending modern romance that confronts notions of destiny, love, and the choices that make a life.",
+        "overview": "After decades apart, childhood friends Nora and Hae Sung are reunited in New York for one fateful weekend as they confront notions of destiny, love, and the choices that make a life.",
+        "releaseDate": "2023-06-02",
+        "runtime": 106,
+        "voteAverage": 7.7,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
+        "director": "Celine Song",
         "cast": [
-            "Danny Elfman",
-            "Chris Sarandon",
-            "Catherine O'Hara",
-            "William Hickey",
-            "Glenn Shadix"
+            "Greta Lee",
+            "Teo Yoo",
+            "John Magaro",
+            "Moon Seung-ah",
+            "Leem Seung-min"
         ],
         "genres": [
-            "Fantasy",
-            "Animation",
-            "Family"
+            "Drama",
+            "Romance"
         ]
     }
 }
