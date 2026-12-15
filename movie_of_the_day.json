@@ -1,27 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-15",
     "movie": {
-        "id": 666277,
-        "title": "Past Lives",
-        "tagline": "A heartrending modern romance that confronts notions of destiny, love, and the choices that make a life.",
-        "overview": "After decades apart, childhood friends Nora and Hae Sung are reunited in New York for one fateful weekend as they confront notions of destiny, love, and the choices that make a life.",
-        "releaseDate": "2023-06-02",
-        "runtime": 106,
-        "voteAverage": 7.7,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
-        "director": "Celine Song",
+        "id": 49571,
+        "title": "Intentions of Murder",
+        "tagline": "",
+        "overview": "The neglected common-law wife of a Japanese librarian is repeatedly harassed by a young man with a heart condition who seduces her with the prospect of a better life.",
+        "releaseDate": "1964-06-28",
+        "runtime": 150,
+        "voteAverage": 7.1,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/2IKiXnPnOXUmYOsuhArqldszYA.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ygpyhavKrCoCSvvXPVWm9cP8wI9.jpg",
+        "director": "Sh\u014dhei Imamura",
         "cast": [
-            "Greta Lee",
-            "Teo Yoo",
-            "John Magaro",
-            "Moon Seung-ah",
-            "Leem Seung-min"
+            "Masumi Harukawa",
+            "K\u014d Nishimura",
+            "Shigeru Tsuyuguchi",
+            "Y\u016bko Kusunoki",
+            "Ranko Akagi"
         ],
         "genres": [
-            "Drama",
-            "Romance"
+            "Drama"
         ]
     }
 }
