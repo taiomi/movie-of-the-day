@@ -1,26 +1,27 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "movie": {
-        "id": 49571,
-        "title": "Intentions of Murder",
-        "tagline": "",
-        "overview": "The neglected common-law wife of a Japanese librarian is repeatedly harassed by a young man with a heart condition who seduces her with the prospect of a better life.",
-        "releaseDate": "1964-06-28",
-        "runtime": 150,
-        "voteAverage": 7.1,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/2IKiXnPnOXUmYOsuhArqldszYA.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ygpyhavKrCoCSvvXPVWm9cP8wI9.jpg",
-        "director": "Sh\u014dhei Imamura",
+        "id": 49462,
+        "title": "Career Girls",
+        "tagline": "All Hannah wanted was a roommate... instead she got a best friend.",
+        "overview": "A young college student in London moves into a flat and becomes best friends with a flatmate; the former moves into her own flat 4 years later but 6 years after their parting, the former returns to London to pay the latter a visit.",
+        "releaseDate": "1997-06-01",
+        "runtime": 87,
+        "voteAverage": 6.641,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/xOjE1pnGKoOXX9zgVBQLmhBt9Ce.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/qznvmpYU0OXP8HbWCWa4U92NNpS.jpg",
+        "director": "Mike Leigh",
         "cast": [
-            "Masumi Harukawa",
-            "K\u014d Nishimura",
-            "Shigeru Tsuyuguchi",
-            "Y\u016bko Kusunoki",
-            "Ranko Akagi"
+            "Katrin Cartlidge",
+            "Lynda Steadman",
+            "Kate Byers",
+            "Mark Benton",
+            "Andy Serkis"
         ],
         "genres": [
-            "Drama"
+            "Drama",
+            "Comedy"
         ]
     }
 }
