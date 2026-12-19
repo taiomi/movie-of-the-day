@@ -1,27 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "movie": {
-        "id": 11506,
-        "title": "The Silence",
-        "tagline": "BERGMAN at his most POWERFUL! SHOCKING! BOLD!",
-        "overview": "Traveling through an unnamed European country on the brink of war, sickly, intellectual Ester, her sister Anna and Anna's young son, Johan, check into a near-empty hotel. A basic inability to communicate among the three seems only to worsen during their stay. Anna provokes her sister by enjoying a dalliance with a local man, while the boy, left to himself, has a series of enigmatic encounters that heighten the growing air of isolation.",
-        "releaseDate": "1963-09-23",
-        "runtime": 95,
-        "voteAverage": 7.516,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/2KkHAsBVZVoMO1Zauvm5rFSxp09.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/mNpd8763X64KKGXnrdnBHdON9np.jpg",
-        "director": "Ingmar Bergman",
+        "id": 487558,
+        "title": "BlacKkKlansman",
+        "tagline": "Infiltrate hate.",
+        "overview": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
+        "releaseDate": "2018-08-09",
+        "runtime": 136,
+        "voteAverage": 7.481,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
+        "director": "Spike Lee",
         "cast": [
-            "Ingrid Thulin",
-            "Gunnel Lindblom",
-            "Birger Malmsten",
-            "H\u00e5kan Jahnberg",
-            "J\u00f6rgen Lindstr\u00f6m"
+            "John David Washington",
+            "Adam Driver",
+            "Topher Grace",
+            "Laura Harrier",
+            "Alec Baldwin"
         ],
         "genres": [
+            "Crime",
             "Drama",
-            "Romance"
+            "History"
         ]
     }
 }
