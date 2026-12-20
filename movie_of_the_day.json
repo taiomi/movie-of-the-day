@@ -1,28 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-20",
     "movie": {
-        "id": 487558,
-        "title": "BlacKkKlansman",
-        "tagline": "Infiltrate hate.",
-        "overview": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
-        "releaseDate": "2018-08-09",
-        "runtime": 136,
-        "voteAverage": 7.481,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/ot3eZ9XfOF42a3zFWluMPWkfCHB.jpg",
-        "director": "Spike Lee",
+        "id": 1923,
+        "title": "Twin Peaks: Fire Walk with Me",
+        "tagline": "In a town like Twin Peaks, no one is innocent.",
+        "overview": "In the questionable town of Deer Meadow, Washington, FBI Agent Desmond inexplicably disappears while hunting for the man who murdered a teen girl. The killer is never apprehended, and, after experiencing dark visions and supernatural encounters, Agent Dale Cooper chillingly predicts that the culprit will claim another life. Meanwhile, in the more cozy town of Twin Peaks, hedonistic beauty Laura Palmer hangs with lowlifes and seems destined for a grisly fate.",
+        "releaseDate": "1992-06-03",
+        "runtime": 135,
+        "voteAverage": 7.464,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/mxsGXqetGnirf99qapYd5MMY1VL.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/amGU1FpELmenVvNmPShW58Orepy.jpg",
+        "director": "David Lynch",
         "cast": [
-            "John David Washington",
-            "Adam Driver",
-            "Topher Grace",
-            "Laura Harrier",
-            "Alec Baldwin"
+            "Sheryl Lee",
+            "Ray Wise",
+            "M\u00e4dchen Amick",
+            "Dana Ashbrook",
+            "Phoebe Augustine"
         ],
         "genres": [
-            "Crime",
             "Drama",
-            "History"
+            "Mystery",
+            "Horror"
         ]
     }
 }
