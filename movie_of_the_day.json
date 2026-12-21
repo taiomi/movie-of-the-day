@@ -1,28 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-21",
     "movie": {
-        "id": 1923,
-        "title": "Twin Peaks: Fire Walk with Me",
-        "tagline": "In a town like Twin Peaks, no one is innocent.",
-        "overview": "In the questionable town of Deer Meadow, Washington, FBI Agent Desmond inexplicably disappears while hunting for the man who murdered a teen girl. The killer is never apprehended, and, after experiencing dark visions and supernatural encounters, Agent Dale Cooper chillingly predicts that the culprit will claim another life. Meanwhile, in the more cozy town of Twin Peaks, hedonistic beauty Laura Palmer hangs with lowlifes and seems destined for a grisly fate.",
-        "releaseDate": "1992-06-03",
-        "runtime": 135,
-        "voteAverage": 7.464,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/mxsGXqetGnirf99qapYd5MMY1VL.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/amGU1FpELmenVvNmPShW58Orepy.jpg",
-        "director": "David Lynch",
+        "id": 1051,
+        "title": "The French Connection",
+        "tagline": "Doyle is bad news\u2014but a good cop.",
+        "overview": "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a suave French drug dealer who may be the key to a huge heroin-smuggling operation.",
+        "releaseDate": "1971-10-09",
+        "runtime": 104,
+        "voteAverage": 7.492,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/pH4saPwMjhnVGwmSH6RkMaHrt3s.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/AsaW2VwcArvQmYjf2wsDjqWEn6f.jpg",
+        "director": "William Friedkin",
         "cast": [
-            "Sheryl Lee",
-            "Ray Wise",
-            "M\u00e4dchen Amick",
-            "Dana Ashbrook",
-            "Phoebe Augustine"
+            "Gene Hackman",
+            "Roy Scheider",
+            "Fernando Rey",
+            "Tony Lo Bianco",
+            "Marcel Bozzuffi"
         ],
         "genres": [
-            "Drama",
-            "Mystery",
-            "Horror"
+            "Action",
+            "Crime",
+            "Thriller"
         ]
     }
 }
