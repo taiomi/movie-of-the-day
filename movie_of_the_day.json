@@ -1,28 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-22",
     "movie": {
-        "id": 1051,
-        "title": "The French Connection",
-        "tagline": "Doyle is bad news\u2014but a good cop.",
-        "overview": "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a suave French drug dealer who may be the key to a huge heroin-smuggling operation.",
-        "releaseDate": "1971-10-09",
-        "runtime": 104,
-        "voteAverage": 7.492,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/pH4saPwMjhnVGwmSH6RkMaHrt3s.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/AsaW2VwcArvQmYjf2wsDjqWEn6f.jpg",
-        "director": "William Friedkin",
+        "id": 147,
+        "title": "The 400 Blows",
+        "tagline": "Angel faces hell-bent for violence.",
+        "overview": "For young Parisian boy Antoine Doinel, life is one difficult situation after another. Surrounded by inconsiderate adults, including his neglectful parents, Antoine spends his days with his best friend, Rene, trying to plan for a better life. When one of their schemes goes awry, Antoine ends up in trouble with the law, leading to even more conflicts with unsympathetic authority figures.",
+        "releaseDate": "1959-06-03",
+        "runtime": 99,
+        "voteAverage": 7.994,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/12PuU23kkDLvTd0nb8hMlE3oShB.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/9w0Kk8Sleb4tkCFEUcvibMzaa16.jpg",
+        "director": "Fran\u00e7ois Truffaut",
         "cast": [
-            "Gene Hackman",
-            "Roy Scheider",
-            "Fernando Rey",
-            "Tony Lo Bianco",
-            "Marcel Bozzuffi"
+            "Jean-Pierre L\u00e9aud",
+            "Claire Maurier",
+            "Albert R\u00e9my",
+            "Georges Flamant",
+            "Patrick Auffay"
         ],
         "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
+            "Drama"
         ]
     }
 }
