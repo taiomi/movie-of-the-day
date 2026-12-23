@@ -1,25 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "movie": {
-        "id": 147,
-        "title": "The 400 Blows",
-        "tagline": "Angel faces hell-bent for violence.",
-        "overview": "For young Parisian boy Antoine Doinel, life is one difficult situation after another. Surrounded by inconsiderate adults, including his neglectful parents, Antoine spends his days with his best friend, Rene, trying to plan for a better life. When one of their schemes goes awry, Antoine ends up in trouble with the law, leading to even more conflicts with unsympathetic authority figures.",
-        "releaseDate": "1959-06-03",
-        "runtime": 99,
-        "voteAverage": 7.994,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/12PuU23kkDLvTd0nb8hMlE3oShB.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/9w0Kk8Sleb4tkCFEUcvibMzaa16.jpg",
-        "director": "Fran\u00e7ois Truffaut",
+        "id": 34647,
+        "title": "Enter the Void",
+        "tagline": "",
+        "overview": "This psychedelic tour of life after death is seen entirely from the point of view of Oscar, a young American drug dealer and addict living in Tokyo with his prostitute sister, Linda. When Oscar is killed by police during a bust gone bad, his spirit journeys from the past -- where he sees his parents before their deaths -- to the present -- where he witnesses his own autopsy -- and then to the future, where he looks out for his sister from beyond the grave.",
+        "releaseDate": "2010-05-05",
+        "runtime": 161,
+        "voteAverage": 7.3,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/skICGEadyeI3qiXbA1Pjx6sOoWU.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/2Mlw0JRNZHXLYxbeJ0LmiCCTiok.jpg",
+        "director": "Gaspar No\u00e9",
         "cast": [
-            "Jean-Pierre L\u00e9aud",
-            "Claire Maurier",
-            "Albert R\u00e9my",
-            "Georges Flamant",
-            "Patrick Auffay"
+            "Paz de la Huerta",
+            "Nathaniel Brown",
+            "Cyril Roy",
+            "Olly Alexander",
+            "Masato Tanno"
         ],
         "genres": [
+            "Fantasy",
             "Drama"
         ]
     }
