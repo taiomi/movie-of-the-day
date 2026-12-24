@@ -1,27 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-24",
     "movie": {
-        "id": 34647,
-        "title": "Enter the Void",
-        "tagline": "",
-        "overview": "This psychedelic tour of life after death is seen entirely from the point of view of Oscar, a young American drug dealer and addict living in Tokyo with his prostitute sister, Linda. When Oscar is killed by police during a bust gone bad, his spirit journeys from the past -- where he sees his parents before their deaths -- to the present -- where he witnesses his own autopsy -- and then to the future, where he looks out for his sister from beyond the grave.",
-        "releaseDate": "2010-05-05",
-        "runtime": 161,
-        "voteAverage": 7.3,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/skICGEadyeI3qiXbA1Pjx6sOoWU.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/2Mlw0JRNZHXLYxbeJ0LmiCCTiok.jpg",
-        "director": "Gaspar No\u00e9",
+        "id": 789,
+        "title": "Closely Watched Trains",
+        "tagline": "All it takes to make a man of a boy is a woman.",
+        "overview": "At a village railway station in occupied Czechoslovakia, a bumbling dispatcher\u2019s apprentice longs to liberate himself from his virginity. Oblivious to the war and the resistance that surrounds him, this young man embarks on a journey of sexual awakening and self-discovery, encountering a universe of frustration, eroticism, and adventure within his sleepy backwater depot.",
+        "releaseDate": "1966-11-18",
+        "runtime": 93,
+        "voteAverage": 7.235,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/oKiOhsSRWO6fRqxtvda8WuCiXBm.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/pe2APM7NsJXfNRfq2cUWdc0dRbQ.jpg",
+        "director": "Ji\u0159\u00ed Menzel",
         "cast": [
-            "Paz de la Huerta",
-            "Nathaniel Brown",
-            "Cyril Roy",
-            "Olly Alexander",
-            "Masato Tanno"
+            "V\u00e1clav Neck\u00e1\u0159",
+            "Jitka Scoffin",
+            "Vladim\u00edr Valenta",
+            "Libu\u0161e Havelkov\u00e1",
+            "Josef Somr"
         ],
         "genres": [
-            "Fantasy",
-            "Drama"
+            "Comedy",
+            "Drama",
+            "War"
         ]
     }
 }

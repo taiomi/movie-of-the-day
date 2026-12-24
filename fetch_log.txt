@@ -2603,3 +2603,7 @@
 [2026-12-23 08:26:05] Selected movie: Enter the Void (ID: 34647) for day 646 since start
 [2026-12-23 08:26:05] Successfully saved movie data for: Enter the Void
 [2026-12-23 08:26:05] Movie fetch process completed
+[2026-12-24 08:24:33] Starting movie fetch process
+[2026-12-24 08:24:33] Selected movie: Closely Watched Trains (ID: 789) for day 647 since start
+[2026-12-24 08:24:33] Successfully saved movie data for: Closely Watched Trains
+[2026-12-24 08:24:33] Movie fetch process completed
