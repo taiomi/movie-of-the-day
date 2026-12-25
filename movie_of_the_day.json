@@ -1,28 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "movie": {
-        "id": 789,
-        "title": "Closely Watched Trains",
-        "tagline": "All it takes to make a man of a boy is a woman.",
-        "overview": "At a village railway station in occupied Czechoslovakia, a bumbling dispatcher\u2019s apprentice longs to liberate himself from his virginity. Oblivious to the war and the resistance that surrounds him, this young man embarks on a journey of sexual awakening and self-discovery, encountering a universe of frustration, eroticism, and adventure within his sleepy backwater depot.",
-        "releaseDate": "1966-11-18",
-        "runtime": 93,
-        "voteAverage": 7.235,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/oKiOhsSRWO6fRqxtvda8WuCiXBm.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/pe2APM7NsJXfNRfq2cUWdc0dRbQ.jpg",
-        "director": "Ji\u0159\u00ed Menzel",
+        "id": 14807,
+        "title": "The Long Good Friday",
+        "tagline": "Who lit the fuse that tore Harold's world apart?",
+        "overview": "In the late 1970s, Cockney crime boss Harold Shand, a gangster trying to become a legitimate property mogul, has big plans to get the American Mafia to bankroll his transformation of a derelict area of London into the possible venue for a future Olympic Games. However, a series of bombings targets his empire on the very weekend the Americans are in town. Shand is convinced there is a traitor in his organization, and sets out to eliminate the rat in typically ruthless fashion.",
+        "releaseDate": "1980-11-01",
+        "runtime": 114,
+        "voteAverage": 7.177,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/pXS667me5Jfoj1b0xuxgjEMKunF.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/vXjf4iCdZB1OvNQuJZyKeSkVWlH.jpg",
+        "director": "John Mackenzie",
         "cast": [
-            "V\u00e1clav Neck\u00e1\u0159",
-            "Jitka Scoffin",
-            "Vladim\u00edr Valenta",
-            "Libu\u0161e Havelkov\u00e1",
-            "Josef Somr"
+            "Bob Hoskins",
+            "Helen Mirren",
+            "Dave King",
+            "Bryan Marshall",
+            "Derek Thompson"
         ],
         "genres": [
-            "Comedy",
-            "Drama",
-            "War"
+            "Crime",
+            "Thriller",
+            "Drama"
         ]
     }
 }

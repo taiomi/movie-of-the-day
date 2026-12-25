@@ -2607,3 +2607,7 @@
 [2026-12-24 08:24:33] Selected movie: Closely Watched Trains (ID: 789) for day 647 since start
 [2026-12-24 08:24:33] Successfully saved movie data for: Closely Watched Trains
 [2026-12-24 08:24:33] Movie fetch process completed
+[2026-12-25 08:41:03] Starting movie fetch process
+[2026-12-25 08:41:03] Selected movie: The Long Good Friday (ID: 14807) for day 648 since start
+[2026-12-25 08:41:04] Successfully saved movie data for: The Long Good Friday
+[2026-12-25 08:41:04] Movie fetch process completed
