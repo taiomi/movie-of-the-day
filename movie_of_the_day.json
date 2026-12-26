@@ -1,28 +1,27 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-26",
     "movie": {
-        "id": 14807,
-        "title": "The Long Good Friday",
-        "tagline": "Who lit the fuse that tore Harold's world apart?",
-        "overview": "In the late 1970s, Cockney crime boss Harold Shand, a gangster trying to become a legitimate property mogul, has big plans to get the American Mafia to bankroll his transformation of a derelict area of London into the possible venue for a future Olympic Games. However, a series of bombings targets his empire on the very weekend the Americans are in town. Shand is convinced there is a traitor in his organization, and sets out to eliminate the rat in typically ruthless fashion.",
-        "releaseDate": "1980-11-01",
-        "runtime": 114,
-        "voteAverage": 7.177,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/pXS667me5Jfoj1b0xuxgjEMKunF.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/vXjf4iCdZB1OvNQuJZyKeSkVWlH.jpg",
-        "director": "John Mackenzie",
+        "id": 3110,
+        "title": "Shane",
+        "tagline": "The greatest story of the West ever filmed!",
+        "overview": "A weary gunfighter attempts to settle down with a homestead family, but a smouldering settler and rancher conflict forces him to act.",
+        "releaseDate": "1953-04-23",
+        "runtime": 118,
+        "voteAverage": 7.321,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/svr5ADpjXTCOQv8hmuJnB7I14Qv.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/mPzUzA0iK50gBdMuux4Dojb7VQL.jpg",
+        "director": "George Stevens",
         "cast": [
-            "Bob Hoskins",
-            "Helen Mirren",
-            "Dave King",
-            "Bryan Marshall",
-            "Derek Thompson"
+            "Alan Ladd",
+            "Jean Arthur",
+            "Van Heflin",
+            "Brandon De Wilde",
+            "Jack Palance"
         ],
         "genres": [
-            "Crime",
-            "Thriller",
-            "Drama"
+            "Drama",
+            "Western"
         ]
     }
 }
