@@ -1,27 +1,26 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2026-12-27",
     "movie": {
-        "id": 3110,
-        "title": "Shane",
-        "tagline": "The greatest story of the West ever filmed!",
-        "overview": "A weary gunfighter attempts to settle down with a homestead family, but a smouldering settler and rancher conflict forces him to act.",
-        "releaseDate": "1953-04-23",
-        "runtime": 118,
-        "voteAverage": 7.321,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/svr5ADpjXTCOQv8hmuJnB7I14Qv.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/mPzUzA0iK50gBdMuux4Dojb7VQL.jpg",
-        "director": "George Stevens",
+        "id": 12762,
+        "title": "Broadway Danny Rose",
+        "tagline": "",
+        "overview": "A hapless talent manager named Danny Rose, by helping a client, gets dragged into a love triangle involving the mob. His story is told in flashback, an anecdote shared amongst a group of comedians over lunch at New York's Carnegie Deli. Rose's one-man talent agency represents countless incompetent entertainers, including a one-legged tap dancer, and one slightly talented one: washed-up lounge singer Lou Canova, whose career is on the rebound.",
+        "releaseDate": "1984-01-27",
+        "runtime": 84,
+        "voteAverage": 7.125,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/tLbk15AVWj5ODiZDdZHT4GThoFe.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sSOb9iof1C3GLd81x9LigSOCRPQ.jpg",
+        "director": "Woody Allen",
         "cast": [
-            "Alan Ladd",
-            "Jean Arthur",
-            "Van Heflin",
-            "Brandon De Wilde",
-            "Jack Palance"
+            "Woody Allen",
+            "Mia Farrow",
+            "Nick Apollo Forte",
+            "Sandy Baron",
+            "Corbett Monica"
         ],
         "genres": [
-            "Drama",
-            "Western"
+            "Comedy"
         ]
     }
 }
