@@ -1,26 +1,29 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "movie": {
-        "id": 12762,
-        "title": "Broadway Danny Rose",
-        "tagline": "",
-        "overview": "A hapless talent manager named Danny Rose, by helping a client, gets dragged into a love triangle involving the mob. His story is told in flashback, an anecdote shared amongst a group of comedians over lunch at New York's Carnegie Deli. Rose's one-man talent agency represents countless incompetent entertainers, including a one-legged tap dancer, and one slightly talented one: washed-up lounge singer Lou Canova, whose career is on the rebound.",
-        "releaseDate": "1984-01-27",
-        "runtime": 84,
-        "voteAverage": 7.125,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/tLbk15AVWj5ODiZDdZHT4GThoFe.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sSOb9iof1C3GLd81x9LigSOCRPQ.jpg",
-        "director": "Woody Allen",
+        "id": 10835,
+        "title": "The Killer",
+        "tagline": "One vicious hitman. One fierce cop. Ten thousand bullets.",
+        "overview": "Mob assassin Jeffrey is no ordinary hired gun; the best in his business, he views his chosen profession as a calling rather than simply a job. So, when beautiful nightclub chanteuse Jennie is blinded in the crossfire of his most recent hit, Jeffrey chooses to retire after one last job to pay for his unintended victim's sight-restoring operation. But when Jeffrey is double-crossed, he reluctantly joins forces with a rogue policeman to make things right.",
+        "releaseDate": "1989-03-24",
+        "runtime": 110,
+        "voteAverage": 7.61,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/8hTxlSqMAHBXAh1eB69ir0BXhzE.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/jetidiki3UjVJEpFwcK2kUrvoR5.jpg",
+        "director": "John Woo",
         "cast": [
-            "Woody Allen",
-            "Mia Farrow",
-            "Nick Apollo Forte",
-            "Sandy Baron",
-            "Corbett Monica"
+            "Chow Yun-Fat",
+            "Danny Lee Sau-yin",
+            "Sally Yeh Chian-wen",
+            "Paul Chu Kong",
+            "Kenneth Tsang"
         ],
         "genres": [
-            "Comedy"
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
         ]
     }
 }

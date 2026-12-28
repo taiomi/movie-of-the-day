@@ -2619,3 +2619,7 @@
 [2026-12-27 08:21:50] Selected movie: Broadway Danny Rose (ID: 12762) for day 650 since start
 [2026-12-27 08:21:50] Successfully saved movie data for: Broadway Danny Rose
 [2026-12-27 08:21:50] Movie fetch process completed
+[2026-12-28 09:27:01] Starting movie fetch process
+[2026-12-28 09:27:01] Selected movie: The Killer (ID: 10835) for day 651 since start
+[2026-12-28 09:27:02] Successfully saved movie data for: The Killer
+[2026-12-28 09:27:02] Movie fetch process completed
