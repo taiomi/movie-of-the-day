@@ -1,29 +1,29 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-28",
+    "lastUpdated": "2026-12-29",
     "movie": {
-        "id": 10835,
-        "title": "The Killer",
-        "tagline": "One vicious hitman. One fierce cop. Ten thousand bullets.",
-        "overview": "Mob assassin Jeffrey is no ordinary hired gun; the best in his business, he views his chosen profession as a calling rather than simply a job. So, when beautiful nightclub chanteuse Jennie is blinded in the crossfire of his most recent hit, Jeffrey chooses to retire after one last job to pay for his unintended victim's sight-restoring operation. But when Jeffrey is double-crossed, he reluctantly joins forces with a rogue policeman to make things right.",
-        "releaseDate": "1989-03-24",
-        "runtime": 110,
-        "voteAverage": 7.61,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/8hTxlSqMAHBXAh1eB69ir0BXhzE.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/jetidiki3UjVJEpFwcK2kUrvoR5.jpg",
-        "director": "John Woo",
+        "id": 986,
+        "title": "Chimes at Midnight",
+        "tagline": "A Distinguished Company Breathes Life Into Shakespeare\u2019s Lusty Age of FALSTAFF",
+        "overview": "Henry IV usurps the English throne, sets in motion the factious War of the Roses and now faces a rebellion led by Northumberland scion Hotspur. Henry's heir, Prince Hal, is a ne'er-do-well carouser who drinks and causes mischief with his low-class friends, especially his rotund father figure, John Falstaff. To redeem his title, Hal may have to choose between allegiance to his real father and loyalty to his friend.",
+        "releaseDate": "1965-12-22",
+        "runtime": 115,
+        "voteAverage": 7.2,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/5Fjxyz3u2Zdco4WeuC3wQ6O5tYQ.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/83aNchGigrkj6uDiknje6OwY6sl.jpg",
+        "director": "Orson Welles",
         "cast": [
-            "Chow Yun-Fat",
-            "Danny Lee Sau-yin",
-            "Sally Yeh Chian-wen",
-            "Paul Chu Kong",
-            "Kenneth Tsang"
+            "Orson Welles",
+            "Keith Baxter",
+            "John Gielgud",
+            "Jeanne Moreau",
+            "Margaret Rutherford"
         ],
         "genres": [
-            "Action",
-            "Crime",
+            "Comedy",
             "Drama",
-            "Thriller"
+            "History",
+            "War"
         ]
     }
 }
