@@ -1,29 +1,29 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "movie": {
-        "id": 986,
-        "title": "Chimes at Midnight",
-        "tagline": "A Distinguished Company Breathes Life Into Shakespeare\u2019s Lusty Age of FALSTAFF",
-        "overview": "Henry IV usurps the English throne, sets in motion the factious War of the Roses and now faces a rebellion led by Northumberland scion Hotspur. Henry's heir, Prince Hal, is a ne'er-do-well carouser who drinks and causes mischief with his low-class friends, especially his rotund father figure, John Falstaff. To redeem his title, Hal may have to choose between allegiance to his real father and loyalty to his friend.",
-        "releaseDate": "1965-12-22",
-        "runtime": 115,
-        "voteAverage": 7.2,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/5Fjxyz3u2Zdco4WeuC3wQ6O5tYQ.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/83aNchGigrkj6uDiknje6OwY6sl.jpg",
-        "director": "Orson Welles",
+        "id": 234,
+        "title": "The Cabinet of Dr. Caligari",
+        "tagline": "You must become Caligari!",
+        "overview": "Francis, a young man, recalls in his memory the horrible experiences he and his fianc\u00e9e Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
+        "releaseDate": "1920-02-27",
+        "runtime": 76,
+        "voteAverage": 7.919,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
+        "director": "Robert Wiene",
         "cast": [
-            "Orson Welles",
-            "Keith Baxter",
-            "John Gielgud",
-            "Jeanne Moreau",
-            "Margaret Rutherford"
+            "Werner Krauss",
+            "Conrad Veidt",
+            "Friedrich Feh\u00e9r",
+            "Lil Dagover",
+            "Hans Heinrich von Twardowski"
         ],
         "genres": [
-            "Comedy",
             "Drama",
-            "History",
-            "War"
+            "Horror",
+            "Thriller",
+            "Crime"
         ]
     }
 }
