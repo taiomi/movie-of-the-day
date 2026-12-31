@@ -1,29 +1,27 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "movie": {
-        "id": 234,
-        "title": "The Cabinet of Dr. Caligari",
-        "tagline": "You must become Caligari!",
-        "overview": "Francis, a young man, recalls in his memory the horrible experiences he and his fianc\u00e9e Jane recently went through. Francis and his friend Alan visit The Cabinet of Dr. Caligari, an exhibit where the mysterious doctor shows the somnambulist Cesare, and awakens him for some moments from his death-like sleep.",
-        "releaseDate": "1920-02-27",
-        "runtime": 76,
-        "voteAverage": 7.919,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/sLq72hBx8Xs2IISVsZJqgjOd31b.jpg",
-        "director": "Robert Wiene",
+        "id": 694,
+        "title": "The Shining",
+        "tagline": "A masterpiece of modern horror.",
+        "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+        "releaseDate": "1980-05-23",
+        "runtime": 144,
+        "voteAverage": 8.197,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+        "director": "Stanley Kubrick",
         "cast": [
-            "Werner Krauss",
-            "Conrad Veidt",
-            "Friedrich Feh\u00e9r",
-            "Lil Dagover",
-            "Hans Heinrich von Twardowski"
+            "Jack Nicholson",
+            "Shelley Duvall",
+            "Danny Lloyd",
+            "Scatman Crothers",
+            "Barry Nelson"
         ],
         "genres": [
-            "Drama",
             "Horror",
-            "Thriller",
-            "Crime"
+            "Thriller"
         ]
     }
 }
