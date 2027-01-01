@@ -1,27 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "movie": {
-        "id": 694,
-        "title": "The Shining",
-        "tagline": "A masterpiece of modern horror.",
-        "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-        "releaseDate": "1980-05-23",
-        "runtime": 144,
-        "voteAverage": 8.197,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
-        "director": "Stanley Kubrick",
+        "id": 39543,
+        "title": "My American Uncle",
+        "tagline": "",
+        "overview": "Professor Henri Laborit uses three people's stories to discuss behaviourist theories of survival, combat, rewards and punishment, and anxiety: Ren\u00e9 is a technical manager at a textile factory and must face the anxiety caused by corporate downsizing; Janine is a self-educated actress\/stylist who learns that the wife of her lover is dying and must decide to let them reunite; and Jean is a controversial career-climbing writer\/politician at a crossroads in life.",
+        "releaseDate": "1980-05-21",
+        "runtime": 126,
+        "voteAverage": 6.977,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/e9gbeslzPIav8ELEPRrKB1EzonF.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/fvUj0nF6u5iigfzZpGfAmTxWozi.jpg",
+        "director": "Alain Resnais",
         "cast": [
-            "Jack Nicholson",
-            "Shelley Duvall",
-            "Danny Lloyd",
-            "Scatman Crothers",
-            "Barry Nelson"
+            "G\u00e9rard Depardieu",
+            "Nicole Garcia",
+            "Roger Pierre",
+            "Nelly Borgeaud",
+            "Pierre Arditi"
         ],
         "genres": [
-            "Horror",
-            "Thriller"
+            "Comedy",
+            "Drama",
+            "Romance"
         ]
     }
 }
