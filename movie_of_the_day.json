@@ -1,28 +1,28 @@
 {
     "version": "1.0",
-    "lastUpdated": "2027-01-01",
+    "lastUpdated": "2027-01-02",
     "movie": {
-        "id": 39543,
-        "title": "My American Uncle",
-        "tagline": "",
-        "overview": "Professor Henri Laborit uses three people's stories to discuss behaviourist theories of survival, combat, rewards and punishment, and anxiety: Ren\u00e9 is a technical manager at a textile factory and must face the anxiety caused by corporate downsizing; Janine is a self-educated actress\/stylist who learns that the wife of her lover is dying and must decide to let them reunite; and Jean is a controversial career-climbing writer\/politician at a crossroads in life.",
-        "releaseDate": "1980-05-21",
-        "runtime": 126,
-        "voteAverage": 6.977,
-        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/e9gbeslzPIav8ELEPRrKB1EzonF.jpg",
-        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/fvUj0nF6u5iigfzZpGfAmTxWozi.jpg",
-        "director": "Alain Resnais",
+        "id": 570670,
+        "title": "The Invisible Man",
+        "tagline": "What you can't see can hurt you.",
+        "overview": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turn lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
+        "releaseDate": "2020-02-26",
+        "runtime": 124,
+        "voteAverage": 7.074,
+        "posterPath": "https:\/\/image.tmdb.org\/t\/p\/w500\/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
+        "backdropPath": "https:\/\/image.tmdb.org\/t\/p\/original\/tweDJNQzBGgsWVF5MC8JhSAk07p.jpg",
+        "director": "Leigh Whannell",
         "cast": [
-            "G\u00e9rard Depardieu",
-            "Nicole Garcia",
-            "Roger Pierre",
-            "Nelly Borgeaud",
-            "Pierre Arditi"
+            "Elisabeth Moss",
+            "Aldis Hodge",
+            "Storm Reid",
+            "Michael Dorman",
+            "Harriet Dyer"
         ],
         "genres": [
-            "Comedy",
-            "Drama",
-            "Romance"
+            "Thriller",
+            "Science Fiction",
+            "Horror"
         ]
     }
 }
